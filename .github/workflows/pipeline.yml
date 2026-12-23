@@ -17,3 +17,11 @@ jobs:
         run: npm install  
       - name: Check style        
         run: npm run eslint
+      - name: Run npm test      
+        run: npm test
+      - name: Run npm run build        
+        run: npm run build
+      - name: Install Playwright Browser        
+        run: npx playwright install-deps
+      - name: Run playwright tests        
+        run: npx playwright test
